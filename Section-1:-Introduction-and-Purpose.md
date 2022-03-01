@@ -1,4 +1,4 @@
-                  This is a simple Ruby on Rails-based photo sharing application. By clicking on the name link, the user can view images, comments, and other information. This application has a comment part which has pre entered data stored in a SQLite database. The images used for this application is stored in S3 bucket. Docker image of this project created and stored on Docker Hub. This application is deployed and run on AWS EC2 instance using docker image from Docker Hub.The purpose of this application is  to teach the fundamentals of Ruby on Rails application development, database creation with Rails, AWS S3 storage bucket creation and use, Docker Hub familiarization, docker image generation, pushing/pulling docker images to/from Docker Hub, AWS EC2 instance creation, deploying application to AWS EC2 (IaaS), and accessing AWS EC2 instance based running application from public IP.
+This is a simple Ruby on Rails-based photo sharing application. By clicking on the name link, the user can view images, comments, and other information. This application has a comment part which has pre entered data stored in a SQLite database. The images used for this application is stored in S3 bucket. Docker image of this project created and stored on Docker Hub. This application is deployed and run on AWS EC2 instance using docker image from Docker Hub.The purpose of this application is  to teach the fundamentals of Ruby on Rails application development, database creation with Rails, AWS S3 storage bucket creation and use, Docker Hub familiarization, docker image generation, pushing/pulling docker images to/from Docker Hub, AWS EC2 instance creation, deploying application to AWS EC2 (IaaS), and accessing AWS EC2 instance based running application from public IP.
 
 YouTube URL      -
 
@@ -30,13 +30,13 @@ Now you can see there are four migration files in db->migrate.
                   Tools->Run Rake Task -> db:migrate
 
 6. To view tables we have to go to Databases which is on the right then Click on + symbol. 
-•   Go to import data sources.
+      •   Go to import data sources.
 
-•   Click SQLite
+      •   Click SQLite
 
-•   Click on Create button.
+      •   Click on Create button.
 
-•   To view go to
+      •   To view go to
 
 	        databases -> Rails PhotoSite development -> schemas -> main -> click users
  
