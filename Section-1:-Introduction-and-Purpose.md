@@ -4,7 +4,7 @@ YouTube URL-
 
 GitHub Wiki Link-
 
-Steps to Create Ruby on Rails Application:
+Steps to create Ruby on Rails Application:
 
 1. Firstly we will Create a new Rails application project
 
@@ -40,7 +40,7 @@ Now you can see there are four migration files in db->migrate.
 
 	        databases -> Rails PhotoSite development -> schemas -> main -> click users
  
-7.Create two controllers for user, and photo and then go to views and crete index.html.erb file for photo and also same for user.
+7. Create two controllers for user, and photo and then go to views and crete index.html.erb file for photo and also same for user.
 
                 views -> photo -> index.html.erb. Add the path of S3 bucket URL which contains image.
 
